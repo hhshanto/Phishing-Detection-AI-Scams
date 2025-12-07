@@ -1,0 +1,31 @@
+# Data
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+
+# Models
+models/*.pkl
+models/*.h5
+models/*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Results
+results/metrics/
+results/plots/
+results/shap_analysis/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
